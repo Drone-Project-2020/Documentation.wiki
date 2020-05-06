@@ -1,5 +1,7 @@
 This page contains links to several resources that can be useful for the development of the project.
 
+* [Install DualBoot Windows/Ubuntu](https://lecrabeinfo.net/installer-ubuntu-20-04-lts-dual-boot-windows-10.html)
+
 * [Parrot ARDroneSDK3](https://developer.parrot.com/docs/SDK3/#general-information)
 
 * [LeapMotion C API](https://developer.leapmotion.com/documentation/v4/index.html)
