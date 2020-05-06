@@ -1,0 +1,1 @@
+This page contains links to several resources that can be useful for the development of the project.
