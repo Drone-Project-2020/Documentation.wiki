@@ -10,3 +10,5 @@ This page contains links to several resources that can be useful for the develop
   * [Github](https://github.com/opencv/opencv)
   * [Documentation](https://docs.opencv.org/4.3.0/)
 
+* [Tensorflow Speech Recognition challenge (2018)](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge)
+
