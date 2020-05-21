@@ -11,4 +11,4 @@ This page contains links to several resources that can be useful for the develop
   * [Documentation](https://docs.opencv.org/4.3.0/)
 
 * [Tensorflow Speech Recognition challenge (2018)](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge)
-
+  * [Speech representation and data exploration](https://www.kaggle.com/davids1992/speech-representation-and-data-exploration)
