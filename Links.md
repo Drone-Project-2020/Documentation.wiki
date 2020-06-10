@@ -12,3 +12,6 @@ This page contains links to several resources that can be useful for the develop
 
 * [Tensorflow Speech Recognition challenge (2018)](https://www.kaggle.com/c/tensorflow-speech-recognition-challenge)
   * [Speech representation and data exploration](https://www.kaggle.com/davids1992/speech-representation-and-data-exploration)
+
+
+* [Python : SpeechRecognition package](https://pypi.org/project/SpeechRecognition/)
